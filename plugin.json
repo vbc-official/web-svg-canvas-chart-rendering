@@ -1,0 +1,17 @@
+{
+  "name": "web-svg-canvas-chart-rendering",
+  "displayName": "Interactive Data Visualization with SVG and Canvas (Trực quan hóa Dữ liệu Tương tác với SVG và HTML5 Canvas)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-svg-canvas-chart-rendering",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Interactive Data Visualization with SVG and Canvas | Trực quan hóa Dữ liệu Tương tác với SVG và HTML5 Canvas - Thiết kế biểu đồ dữ liệu sắc nét",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-svg-canvas-chart-rendering (Trực quan hóa Dữ liệu Tương tác với SVG và HTML5 Canvas) to my current task",
+    "Validate inputs and checklist for web-svg-canvas-chart-rendering"
+  ]
+}
